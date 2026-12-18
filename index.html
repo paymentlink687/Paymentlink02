@@ -55,20 +55,20 @@
 
             <!-- Customer Details Summary -->
             <div class="bg-slate-50/70 rounded-2xl p-4 border border-slate-200/80 space-y-2.5">
-                <div class="flex justify-between items-center text-sm">
-                    <span class="text-slate-500 font-medium">Customer Name</span>
-                    <span class="text-slate-800 font-bold bg-white px-2.5 py-0.5 rounded-lg border border-slate-200 text-xs sm:text-sm">JYOTI HEMANT MORE</span>
+                <div class="flex justify-between items-center text-sm gap-3">
+                    <span class="text-slate-500 font-medium shrink-0">Customer Name</span>
+                    <span class="text-slate-800 font-bold bg-white px-2.5 py-0.5 rounded-lg border border-slate-200 text-xs sm:text-sm text-right">RAVINDRA SINGH NATHAWAT</span>
                 </div>
-                <div class="flex justify-between items-center text-sm border-t border-slate-200/60 pt-2.5">
-                    <span class="text-slate-500 font-medium">Loan Name</span>
-                    <span class="text-slate-800 font-bold">Astra cash</span>
+                <div class="flex justify-between items-center text-sm border-t border-slate-200/60 pt-2.5 gap-3">
+                    <span class="text-slate-500 font-medium shrink-0">Loan Name</span>
+                    <span class="text-slate-800 font-bold text-right">REPAY</span>
                 </div>
             </div>
 
             <!-- Amount Display -->
             <div class="bg-gradient-to-r from-slate-900 to-slate-800 text-white p-4 rounded-2xl flex justify-between items-center shadow-md">
                 <span class="text-slate-300 text-sm font-medium">Total Payable Amount</span>
-                <span class="text-2xl font-black text-emerald-400">₹ 5,300</span>
+                <span class="text-2xl font-black text-emerald-400">₹ 17,600</span>
             </div>
 
             <!-- VPA / UPI ID Input & Copy -->
@@ -76,10 +76,10 @@
                 <label class="text-slate-600 text-xs font-bold uppercase tracking-wider block">Payable UPI ID</label>
                 <div class="flex space-x-2">
                     <div class="relative w-full">
-                        <input type="text" id="vpa-id" readonly value="ashunaik@ptyes" 
+                        <input type="text" id="vpa-id" readonly value="payyourloan38@okaxis" 
                                class="bg-slate-50 border border-slate-300 rounded-xl px-4 py-3 text-sm font-semibold text-slate-800 w-full focus:outline-none focus:ring-2 focus:ring-blue-500/20 select-all">
                     </div>
-                    <button onclick="copyVPA()" class="bg-blue-600 hover:bg-blue-700 active:scale-95 text-white font-bold px-5 py-3 rounded-xl text-sm transition-all shadow-md shadow-blue-500/20 btn-pulse flex items-center space-x-1 whitespace-nowrap">
+                    <button type="button" onclick="copyVPA()" class="bg-blue-600 hover:bg-blue-700 active:scale-95 text-white font-bold px-5 py-3 rounded-xl text-sm transition-all shadow-md shadow-blue-500/20 btn-pulse flex items-center space-x-1 whitespace-nowrap">
                         <i class="fa-regular fa-copy text-xs"></i>
                         <span>Copy</span>
                     </button>
@@ -90,19 +90,19 @@
             <div class="space-y-2">
                 <span class="text-slate-600 text-xs font-bold uppercase tracking-wider block">Pay with any UPI App</span>
                 <div class="grid grid-cols-2 gap-3">
-                    <a href="upi://pay?pa=ashunaik@ptyes&pn=Astra%20cash&am=5300&cu=INR" 
+                    <a href="upi://pay?pa=payyourloan38@okaxis&pn=REPAY&am=17600&cu=INR" 
                        class="border border-slate-200 hover:border-sky-400 rounded-2xl p-3 flex items-center justify-center h-14 bg-white hover:bg-sky-50/30 transition-all shadow-sm group">
                         <span class="text-sky-600 font-extrabold text-base group-hover:scale-105 transition-transform">pay<span class="text-cyan-500">tm</span></span>
                     </a>
-                    <a href="upi://pay?pa=ashunaik@ptyes&pn=Astra%20cash&am=5300&cu=INR" 
+                    <a href="upi://pay?pa=payyourloan38@okaxis&pn=REPAY&am=17600&cu=INR" 
                        class="border border-slate-200 hover:border-indigo-400 rounded-2xl p-3 flex items-center justify-center h-14 bg-white hover:bg-indigo-50/30 transition-all shadow-sm group">
                         <span class="text-indigo-700 font-extrabold text-base group-hover:scale-105 transition-transform">Phone<span class="text-purple-600">Pe</span></span>
                     </a>
-                    <a href="upi://pay?pa=ashunaik@ptyes&pn=Astra%20cash&am=5300&cu=INR" 
+                    <a href="upi://pay?pa=payyourloan38@okaxis&pn=REPAY&am=17600&cu=INR" 
                        class="border border-slate-200 hover:border-slate-400 rounded-2xl p-3 flex items-center justify-center h-14 bg-white hover:bg-slate-50 transition-all shadow-sm group">
                         <span class="text-slate-700 font-bold text-base group-hover:scale-105 transition-transform"><span class="text-blue-500">G</span> Pay</span>
                     </a>
-                    <a href="upi://pay?pa=ashunaik@ptyes&pn=Astra%20cash&am=5300&cu=INR" 
+                    <a href="upi://pay?pa=payyourloan38@okaxis&pn=REPAY&am=17600&cu=INR" 
                        class="border border-slate-200 hover:border-emerald-400 rounded-2xl p-3 flex items-center justify-center h-14 bg-white hover:bg-emerald-50/30 transition-all shadow-sm group">
                         <span class="text-emerald-600 font-black italic tracking-wider text-base group-hover:scale-105 transition-transform">OTHER UPI</span>
                     </a>
@@ -117,11 +117,11 @@
                 </label>
                 <input type="text" id="utr-input" placeholder="e.g. 3241XXXXXX12" 
                        class="w-full border border-slate-300 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-blue-600 focus:ring-2 focus:ring-blue-600/20 transition-all">
-                <p id="utr-error" class="text-rose-500 text-xs hidden">Please enter a valid UTR number before submitting.</p>
+                <p id="utr-error" class="text-rose-500 text-xs hidden">Please enter a valid UTR / reference number (at least 6 characters).</p>
             </div>
 
             <!-- Submit Button -->
-            <button id="submitBtn" onclick="submitUTR()" class="w-full bg-blue-600 hover:bg-blue-700 active:scale-[0.99] text-white font-bold py-3.5 rounded-xl text-base transition-all shadow-lg shadow-blue-600/25 flex items-center justify-center space-x-2">
+            <button id="submitBtn" type="button" onclick="submitUTR()" class="w-full bg-blue-600 hover:bg-blue-700 active:scale-[0.99] text-white font-bold py-3.5 rounded-xl text-base transition-all shadow-lg shadow-blue-600/25 flex items-center justify-center space-x-2">
                 <span>Submit Payment UTR</span>
                 <i class="fa-solid fa-arrow-right text-xs"></i>
             </button>
@@ -137,7 +137,7 @@
             </div>
             <h3 class="text-slate-900 font-bold text-xl mb-2">Payment Successful</h3>
             <p class="text-slate-500 text-sm font-medium leading-relaxed mb-6">Payment successful. Thank you!</p>
-            <button onclick="closeModal()" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2.5 rounded-xl text-sm transition-colors">
+            <button type="button" onclick="closeModal()" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2.5 rounded-xl text-sm transition-colors">
                 OK
             </button>
         </div>
@@ -152,11 +152,20 @@
     <script>
         function copyVPA() {
             const vpaInput = document.getElementById('vpa-id');
-            navigator.clipboard.writeText(vpaInput.value).then(() => {
-                showToast();
-            }).catch(err => {
-                console.error('Copy Failed: ', err);
-            });
+            if (navigator.clipboard && window.isSecureContext) {
+                navigator.clipboard.writeText(vpaInput.value)
+                    .then(() => showToast())
+                    .catch(() => fallbackCopy(vpaInput));
+            } else {
+                fallbackCopy(vpaInput);
+            }
+        }
+
+        function fallbackCopy(input) {
+            input.select();
+            input.setSelectionRange(0, input.value.length);
+            document.execCommand('copy');
+            showToast();
         }
 
         function showToast() {
@@ -174,9 +183,9 @@
             const utrInput = document.getElementById('utr-input');
             const utrError = document.getElementById('utr-error');
             const btn = document.getElementById('submitBtn');
-            
-            // Validation Check
-            if (!utrInput.value.trim()) {
+            const utrValue = utrInput.value.trim();
+
+            if (!utrValue || utrValue.length < 6) {
                 utrError.classList.remove('hidden');
                 utrInput.classList.add('border-rose-500');
                 return;
@@ -185,17 +194,14 @@
             utrError.classList.add('hidden');
             utrInput.classList.remove('border-rose-500');
 
-            // Show Loading State on Button
             btn.disabled = true;
             btn.innerHTML = `<i class="fa-solid fa-spinner fa-spin text-sm"></i> <span>Processing...</span>`;
             btn.classList.add('opacity-80', 'cursor-not-allowed');
 
-            // Simulate Delay (1.5 seconds) then show modal
             setTimeout(() => {
                 const modal = document.getElementById('customModal');
                 modal.classList.remove('hidden');
 
-                // Update Button State to Submitted
                 btn.innerHTML = `<i class="fa-solid fa-check"></i> <span>Submitted</span>`;
                 btn.classList.remove('bg-blue-600', 'hover:bg-blue-700', 'shadow-blue-600/25', 'opacity-80');
                 btn.classList.add('bg-emerald-600');
@@ -206,9 +212,9 @@
             document.getElementById('customModal').classList.add('hidden');
         }
 
-        let time = 286; 
+        let time = 286;
         const timerElement = document.getElementById('timer');
-        
+
         const countdown = setInterval(() => {
             if (time <= 0) {
                 clearInterval(countdown);
@@ -217,8 +223,8 @@
                 return;
             }
             time--;
-            let minutes = Math.floor(time / 60);
-            let seconds = time % 60;
+            const minutes = Math.floor(time / 60);
+            const seconds = time % 60;
             timerElement.textContent = `${minutes.toString().padStart(2, '0')}:${seconds.toString().padStart(2, '0')}`;
         }, 1000);
     </script>
